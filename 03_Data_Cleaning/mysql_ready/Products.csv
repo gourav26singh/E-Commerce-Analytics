@@ -1,0 +1,801 @@
+﻿product_id,product_name,category,sub_category,brand,cost_price,selling_price
+P0001,Zenith Travel Accessories 001,Accessories,Travel Accessories,Zenith,29993.13,35136.54
+P0002,Zenith Home Decor 002,Home & Kitchen,Home Decor,Zenith,16785.37,19590.98
+P0003,Viva Furniture 003,Home & Kitchen,Furniture,Viva,48500.01,67643.26
+P0004,Viva Non-Fiction 004,Books,Non-Fiction,Viva,30931.45,40886.6
+P0005,Prime Team Sports 005,Sports,Team Sports,Prime,14667.77,19389.49
+P0006,TechPro Bags 006,Fashion,Bags,TechPro,19215.73,27756.47
+P0007,Viva Audio 007,Electronics,Audio,Viva,30436.11,35801.17
+P0008,HomeCraft Jewelry 008,Accessories,Jewelry,HomeCraft,47118.76,61531.69
+P0009,Orbit Men Clothing 009,Fashion,Men Clothing,Orbit,5018.95,6754.49
+P0010,Aster Travel Accessories 010,Accessories,Travel Accessories,Aster,30558.33,42627.47
+P0011,Nova Furniture 011,Home & Kitchen,Furniture,Nova,13050.18,17469.39
+P0012,Peak Women Clothing 012,Fashion,Women Clothing,Peak,10515.89,13747.86
+P0013,UrbanEdge Sportswear 013,Sports,Sportswear,UrbanEdge,38790.37,55471.57
+P0014,Zenith Technology 014,Books,Technology,Zenith,28586.63,36930.36
+P0015,Viva Technology 015,Books,Technology,Viva,19525.56,23617.05
+P0016,Orbit Team Sports 016,Sports,Team Sports,Orbit,48267.98,63729.24
+P0017,Nova Fitness 017,Sports,Fitness,Nova,929.47,1170.87
+P0018,Zenith Smart Home 018,Electronics,Smart Home,Zenith,425.28,590.76
+P0019,TechPro Smart Home 019,Electronics,Smart Home,TechPro,39540.25,52191.82
+P0020,Orbit Footwear 020,Fashion,Footwear,Orbit,5926.07,8325.09
+P0021,Nova Haircare 021,Beauty,Haircare,Nova,3318.38,4057.13
+P0022,Zenith Sportswear 022,Sports,Sportswear,Zenith,13844.88,18070.48
+P0023,TechPro Kitchen 023,Home & Kitchen,Kitchen,TechPro,38075.13,49696.48
+P0024,Aster Jewelry 024,Accessories,Jewelry,Aster,2165.61,2933.36
+P0025,TechPro Women Clothing 025,Fashion,Women Clothing,TechPro,1716.74,2283.29
+P0026,HomeCraft Skincare 026,Beauty,Skincare,HomeCraft,45392.19,54573.51
+P0027,HomeCraft Sportswear 027,Sports,Sportswear,HomeCraft,47151.25,62127.69
+P0028,UrbanEdge Furniture 028,Home & Kitchen,Furniture,UrbanEdge,31274.05,38078.0
+P0029,HomeCraft Outdoor 029,Sports,Outdoor,HomeCraft,44644.07,57947.24
+P0030,Prime Footwear 030,Fashion,Footwear,Prime,16002.47,18503.93
+P0031,Prime Audio 031,Electronics,Audio,Prime,40928.04,57464.65
+P0032,Zenith Jewelry 032,Accessories,Jewelry,Zenith,26774.36,34271.02
+P0033,Orbit Audio 033,Electronics,Audio,Orbit,16980.12,24301.27
+P0034,Zenith Technology 034,Books,Technology,Zenith,35195.5,43642.34
+P0035,HomeCraft Mobile Accessories 035,Electronics,Mobile Accessories,HomeCraft,12456.77,16813.9
+P0036,Viva Kitchen 036,Home & Kitchen,Kitchen,Viva,14349.3,16245.89
+P0037,UrbanEdge Mobile Accessories 037,Electronics,Mobile Accessories,UrbanEdge,20640.2,23342.14
+P0038,TechPro Laptops 038,Electronics,Laptops,TechPro,34083.17,44144.81
+P0039,Peak Bags 039,Fashion,Bags,Peak,12216.46,16392.1
+P0040,Nova Appliances 040,Home & Kitchen,Appliances,Nova,36451.58,45249.84
+P0041,Peak Haircare 041,Beauty,Haircare,Peak,20031.4,27832.08
+P0042,Peak Laptops 042,Electronics,Laptops,Peak,34836.27,48884.29
+P0043,HomeCraft Makeup 043,Beauty,Makeup,HomeCraft,976.9,1259.22
+P0044,Aster Appliances 044,Home & Kitchen,Appliances,Aster,8842.17,11919.33
+P0045,Zenith Jewelry 045,Accessories,Jewelry,Zenith,7005.42,8634.54
+P0046,Aster Mobile Accessories 046,Electronics,Mobile Accessories,Aster,27141.18,36629.98
+P0047,Orbit Travel Accessories 047,Accessories,Travel Accessories,Orbit,49111.09,63377.36
+P0048,Nova Mobile Accessories 048,Electronics,Mobile Accessories,Nova,4791.17,6784.69
+P0049,Aster Team Sports 049,Sports,Team Sports,Aster,17050.64,21061.62
+P0050,Zenith Appliances 050,Home & Kitchen,Appliances,Zenith,20314.73,28703.98
+P0051,Nova Makeup 051,Beauty,Makeup,Nova,8207.19,11625.67
+P0052,TechPro Haircare 052,Beauty,Haircare,TechPro,18708.3,26757.43
+P0053,UrbanEdge Laptops 053,Electronics,Laptops,UrbanEdge,8166.28,10625.0
+P0054,Prime Education 054,Books,Education,Prime,8919.87,10043.46
+P0055,HomeCraft Fiction 055,Books,Fiction,HomeCraft,18418.47,25151.83
+P0056,Nova Kitchen 056,Home & Kitchen,Kitchen,Nova,27195.63,35025.49
+P0057,Peak Education 057,Books,Education,Peak,12312.88,17744.01
+P0058,Peak Sportswear 058,Sports,Sportswear,Peak,45319.02,57253.79
+P0059,Nova Outdoor 059,Sports,Outdoor,Nova,28908.66,37076.25
+P0060,TechPro Team Sports 060,Sports,Team Sports,TechPro,28664.41,39374.09
+P0061,Viva Smart Home 061,Electronics,Smart Home,Viva,44192.18,60399.54
+P0062,Nova Team Sports 062,Sports,Team Sports,Nova,27705.33,36262.3
+P0063,HomeCraft Skincare 063,Beauty,Skincare,HomeCraft,14828.28,18492.08
+P0064,TechPro Watches 064,Accessories,Watches,TechPro,8599.21,11211.17
+P0065,Orbit Jewelry 065,Accessories,Jewelry,Orbit,46511.34,53173.5
+P0066,Peak Bags 066,Fashion,Bags,Peak,18028.54,21704.09
+P0067,Orbit Women Clothing 067,Fashion,Women Clothing,Orbit,37077.32,50054.95
+P0068,Aster Furniture 068,Home & Kitchen,Furniture,Aster,14785.55,20508.88
+P0069,Prime Furniture 069,Home & Kitchen,Furniture,Prime,30633.96,35134.89
+P0070,HomeCraft Watches 070,Accessories,Watches,HomeCraft,39945.01,53306.14
+P0071,TechPro Technology 071,Books,Technology,TechPro,16999.06,21145.85
+P0072,Aster Bags 072,Fashion,Bags,Aster,33650.5,41332.59
+P0073,Peak Footwear 073,Fashion,Footwear,Peak,29603.04,33453.36
+P0074,Peak Haircare 074,Beauty,Haircare,Peak,15267.79,19805.95
+P0075,Zenith Fitness 075,Sports,Fitness,Zenith,38534.18,45902.72
+P0076,HomeCraft Sportswear 076,Sports,Sportswear,HomeCraft,42124.85,49881.95
+P0077,TechPro Education 077,Books,Education,TechPro,31925.88,43406.75
+P0078,Orbit Outdoor 078,Sports,Outdoor,Orbit,16249.38,22463.33
+P0079,Orbit Stationery 079,Accessories,Stationery,Orbit,4061.05,4582.35
+P0080,Aster Outdoor 080,Sports,Outdoor,Aster,21501.48,28966.9
+P0081,Orbit Mobile Accessories 081,Electronics,Mobile Accessories,Orbit,7948.39,9558.58
+P0082,Prime Non-Fiction 082,Books,Non-Fiction,Prime,33060.84,40082.24
+P0083,Viva Sportswear 083,Sports,Sportswear,Viva,30644.28,38564.85
+P0084,TechPro Haircare 084,Beauty,Haircare,TechPro,37928.63,42660.22
+P0085,Viva Technology 085,Books,Technology,Viva,4843.73,5922.75
+P0086,Viva Technology 086,Books,Technology,Viva,23787.57,27410.07
+P0087,HomeCraft Sportswear 087,Sports,Sportswear,HomeCraft,8784.11,11095.83
+P0088,Orbit Jewelry 088,Accessories,Jewelry,Orbit,47464.91,67049.15
+P0089,Orbit Makeup 089,Beauty,Makeup,Orbit,31349.12,40316.06
+P0090,Viva Smart Home 090,Electronics,Smart Home,Viva,34245.59,45314.82
+P0091,Nova Jewelry 091,Accessories,Jewelry,Nova,43379.87,57695.8
+P0092,UrbanEdge Personal Care 092,Beauty,Personal Care,UrbanEdge,28732.35,33398.63
+P0093,Viva Sportswear 093,Sports,Sportswear,Viva,31353.09,43604.02
+P0094,UrbanEdge Footwear 094,Fashion,Footwear,UrbanEdge,2092.31,2770.27
+P0095,Orbit Watches 095,Accessories,Watches,Orbit,16050.94,22452.2
+P0096,UrbanEdge Women Clothing 096,Fashion,Women Clothing,UrbanEdge,13145.62,16874.93
+P0097,UrbanEdge Men Clothing 097,Fashion,Men Clothing,UrbanEdge,31502.8,44405.27
+P0098,Viva Skincare 098,Beauty,Skincare,Viva,48383.89,62939.25
+P0099,Zenith Fitness 099,Sports,Fitness,Zenith,40370.71,58411.04
+P0100,Nova Haircare 100,Beauty,Haircare,Nova,38854.19,47886.44
+P0101,Viva Technology 101,Books,Technology,Viva,12044.05,16191.4
+P0102,TechPro Watches 102,Accessories,Watches,TechPro,5290.72,7501.41
+P0103,Prime Technology 103,Books,Technology,Prime,16104.47,22796.24
+P0104,Prime Smart Home 104,Electronics,Smart Home,Prime,42380.09,52429.2
+P0105,HomeCraft Haircare 105,Beauty,Haircare,HomeCraft,28735.88,38175.8
+P0106,TechPro Fitness 106,Sports,Fitness,TechPro,30181.68,39318.34
+P0107,Viva Team Sports 107,Sports,Team Sports,Viva,39610.22,54684.84
+P0108,Orbit Fitness 108,Sports,Fitness,Orbit,48716.27,70573.18
+P0109,TechPro Men Clothing 109,Fashion,Men Clothing,TechPro,44402.05,54872.14
+P0110,Prime Footwear 110,Fashion,Footwear,Prime,38111.3,50459.82
+P0111,Aster Outdoor 111,Sports,Outdoor,Aster,21390.66,25528.69
+P0112,Orbit Mobile Accessories 112,Electronics,Mobile Accessories,Orbit,7458.25,9616.65
+P0113,Zenith Education 113,Books,Education,Zenith,18807.4,23364.66
+P0114,Aster Skincare 114,Beauty,Skincare,Aster,49302.15,67475.65
+P0115,TechPro Technology 115,Books,Technology,TechPro,38890.77,50724.2
+P0116,Orbit Furniture 116,Home & Kitchen,Furniture,Orbit,16613.09,20988.46
+P0117,UrbanEdge Fitness 117,Sports,Fitness,UrbanEdge,23512.73,26771.13
+P0118,Prime Personal Care 118,Beauty,Personal Care,Prime,37248.95,50090.27
+P0119,Prime Haircare 119,Beauty,Haircare,Prime,18837.3,22873.85
+P0120,Viva Mobile Accessories 120,Electronics,Mobile Accessories,Viva,48166.64,54139.83
+P0121,Viva Fitness 121,Sports,Fitness,Viva,2313.53,3297.09
+P0122,HomeCraft Skincare 122,Beauty,Skincare,HomeCraft,27759.64,39970.27
+P0123,Prime Footwear 123,Fashion,Footwear,Prime,10957.93,13337.81
+P0124,Peak Laptops 124,Electronics,Laptops,Peak,29278.07,41498.21
+P0125,Orbit Audio 125,Electronics,Audio,Orbit,47528.01,67194.48
+P0126,Viva Personal Care 126,Beauty,Personal Care,Viva,13977.45,16522.46
+P0127,Orbit Bags 127,Fashion,Bags,Orbit,11585.33,13992.29
+P0128,HomeCraft Fitness 128,Sports,Fitness,HomeCraft,49312.61,66591.42
+P0129,Nova Laptops 129,Electronics,Laptops,Nova,20648.66,27233.89
+P0130,TechPro Fitness 130,Sports,Fitness,TechPro,41153.48,58990.8
+P0131,Prime Sportswear 131,Sports,Sportswear,Prime,20999.42,29982.98
+P0132,Viva Footwear 132,Fashion,Footwear,Viva,1464.39,1822.04
+P0133,Nova Mobile Accessories 133,Electronics,Mobile Accessories,Nova,18930.44,25884.74
+P0134,Nova Mobile Accessories 134,Electronics,Mobile Accessories,Nova,41940.69,53460.49
+P0135,Nova Home Decor 135,Home & Kitchen,Home Decor,Nova,831.55,952.02
+P0136,Viva Skincare 136,Beauty,Skincare,Viva,49985.93,72424.12
+P0137,Viva Sportswear 137,Sports,Sportswear,Viva,36347.12,49789.62
+P0138,Viva Kitchen 138,Home & Kitchen,Kitchen,Viva,22609.63,26286.47
+P0139,HomeCraft Kitchen 139,Home & Kitchen,Kitchen,HomeCraft,11547.84,15493.29
+P0140,Zenith Bags 140,Fashion,Bags,Zenith,1255.91,1613.08
+P0141,TechPro Non-Fiction 141,Books,Non-Fiction,TechPro,26080.15,36544.03
+P0142,Viva Technology 142,Books,Technology,Viva,4557.15,6294.79
+P0143,Aster Smart Home 143,Electronics,Smart Home,Aster,37793.59,50065.25
+P0144,TechPro Footwear 144,Fashion,Footwear,TechPro,45172.08,59794.15
+P0145,UrbanEdge Women Clothing 145,Fashion,Women Clothing,UrbanEdge,29557.4,36930.21
+P0146,UrbanEdge Home Decor 146,Home & Kitchen,Home Decor,UrbanEdge,17510.54,22581.88
+P0147,Aster Travel Accessories 147,Accessories,Travel Accessories,Aster,26251.57,35445.44
+P0148,Orbit Team Sports 148,Sports,Team Sports,Orbit,46340.39,59426.84
+P0149,Zenith Personal Care 149,Beauty,Personal Care,Zenith,2436.18,3227.61
+P0150,TechPro Men Clothing 150,Fashion,Men Clothing,TechPro,26932.58,34253.91
+P0151,Peak Stationery 151,Accessories,Stationery,Peak,34928.73,41195.72
+P0152,Prime Personal Care 152,Beauty,Personal Care,Prime,44854.9,57253.12
+P0153,UrbanEdge Team Sports 153,Sports,Team Sports,UrbanEdge,30156.48,36002.92
+P0154,UrbanEdge Fitness 154,Sports,Fitness,UrbanEdge,14037.73,16542.25
+P0155,Nova Outdoor 155,Sports,Outdoor,Nova,26791.01,33153.26
+P0156,Nova Non-Fiction 156,Books,Non-Fiction,Nova,25245.35,34026.45
+P0157,Prime Mobile Accessories 157,Electronics,Mobile Accessories,Prime,24135.1,32509.23
+P0158,Nova Education 158,Books,Education,Nova,13952.35,19338.6
+P0159,HomeCraft Audio 159,Electronics,Audio,HomeCraft,10586.06,13150.59
+P0160,Orbit Non-Fiction 160,Books,Non-Fiction,Orbit,38033.78,49265.83
+P0161,Orbit Men Clothing 161,Fashion,Men Clothing,Orbit,1978.66,2380.93
+P0162,Aster Stationery 162,Accessories,Stationery,Aster,25657.12,33241.3
+P0163,Orbit Outdoor 163,Sports,Outdoor,Orbit,17804.21,22274.21
+P0164,Viva Audio 164,Electronics,Audio,Viva,9236.85,12064.33
+P0165,Peak Audio 165,Electronics,Audio,Peak,16475.74,19103.97
+P0166,HomeCraft Laptops 166,Electronics,Laptops,HomeCraft,23777.4,29417.03
+P0167,UrbanEdge Laptops 167,Electronics,Laptops,UrbanEdge,4482.98,5815.52
+P0168,Zenith Footwear 168,Fashion,Footwear,Zenith,29388.79,38389.73
+P0169,Viva Men Clothing 169,Fashion,Men Clothing,Viva,18249.65,24329.57
+P0170,Zenith Footwear 170,Fashion,Footwear,Zenith,24987.65,30710.2
+P0171,Viva Laptops 171,Electronics,Laptops,Viva,5223.86,6114.23
+P0172,HomeCraft Travel Accessories 172,Accessories,Travel Accessories,HomeCraft,42563.25,48905.3
+P0173,Zenith Education 173,Books,Education,Zenith,44853.76,51423.81
+P0174,Zenith Home Decor 174,Home & Kitchen,Home Decor,Zenith,34893.53,50564.02
+P0175,HomeCraft Non-Fiction 175,Books,Non-Fiction,HomeCraft,48478.1,68141.66
+P0176,Nova Non-Fiction 176,Books,Non-Fiction,Nova,24613.83,33439.26
+P0177,UrbanEdge Fiction 177,Books,Fiction,UrbanEdge,27904.63,36516.9
+P0178,Viva Kitchen 178,Home & Kitchen,Kitchen,Viva,9474.13,11623.0
+P0179,Nova Appliances 179,Home & Kitchen,Appliances,Nova,36851.92,47717.61
+P0180,Peak Mobile Accessories 180,Electronics,Mobile Accessories,Peak,29124.73,34103.3
+P0181,TechPro Skincare 181,Beauty,Skincare,TechPro,2733.4,3365.03
+P0182,Aster Men Clothing 182,Fashion,Men Clothing,Aster,27513.76,32647.03
+P0183,Nova Bags 183,Fashion,Bags,Nova,7070.41,7925.18
+P0184,Zenith Audio 184,Electronics,Audio,Zenith,30364.18,41966.8
+P0185,Viva Watches 185,Accessories,Watches,Viva,41556.38,59777.14
+P0186,Zenith Fiction 186,Books,Fiction,Zenith,49547.83,58845.51
+P0187,Nova Home Decor 187,Home & Kitchen,Home Decor,Nova,37094.86,48578.54
+P0188,Prime Team Sports 188,Sports,Team Sports,Prime,37562.52,51980.79
+P0189,Viva Kitchen 189,Home & Kitchen,Kitchen,Viva,40756.55,54594.01
+P0190,HomeCraft Women Clothing 190,Fashion,Women Clothing,HomeCraft,15912.4,20911.14
+P0191,Zenith Bags 191,Fashion,Bags,Zenith,22040.88,27427.49
+P0192,Peak Kitchen 192,Home & Kitchen,Kitchen,Peak,27058.09,34222.69
+P0193,Nova Laptops 193,Electronics,Laptops,Nova,44993.79,56093.04
+P0194,Zenith Fiction 194,Books,Fiction,Zenith,11566.92,15027.05
+P0195,TechPro Non-Fiction 195,Books,Non-Fiction,TechPro,31441.25,38689.05
+P0196,Nova Makeup 196,Beauty,Makeup,Nova,26743.04,37840.99
+P0197,Peak Skincare 197,Beauty,Skincare,Peak,37657.3,50961.76
+P0198,Nova Home Decor 198,Home & Kitchen,Home Decor,Nova,1821.59,2382.76
+P0199,Orbit Men Clothing 199,Fashion,Men Clothing,Orbit,17202.78,23929.32
+P0200,HomeCraft Stationery 200,Accessories,Stationery,HomeCraft,22931.46,30253.62
+P0201,Zenith Watches 201,Accessories,Watches,Zenith,7623.38,9114.92
+P0202,UrbanEdge Skincare 202,Beauty,Skincare,UrbanEdge,758.32,999.08
+P0203,Orbit Personal Care 203,Beauty,Personal Care,Orbit,12702.18,15675.5
+P0204,Orbit Furniture 204,Home & Kitchen,Furniture,Orbit,17224.83,20584.12
+P0205,Orbit Stationery 205,Accessories,Stationery,Orbit,47372.07,55454.03
+P0206,UrbanEdge Team Sports 206,Sports,Team Sports,UrbanEdge,30630.99,34489.77
+P0207,HomeCraft Makeup 207,Beauty,Makeup,HomeCraft,45949.71,63444.05
+P0208,Orbit Team Sports 208,Sports,Team Sports,Orbit,38596.65,47997.39
+P0209,TechPro Mobile Accessories 209,Electronics,Mobile Accessories,TechPro,36861.75,52651.15
+P0210,Aster Education 210,Books,Education,Aster,6272.12,7513.05
+P0211,HomeCraft Women Clothing 211,Fashion,Women Clothing,HomeCraft,6364.43,9062.17
+P0212,Aster Jewelry 212,Accessories,Jewelry,Aster,11485.67,15168.03
+P0213,Viva Watches 213,Accessories,Watches,Viva,16859.58,23349.53
+P0214,Prime Outdoor 214,Sports,Outdoor,Prime,5846.22,7347.45
+P0215,Peak Footwear 215,Fashion,Footwear,Peak,17415.35,21499.15
+P0216,Nova Footwear 216,Fashion,Footwear,Nova,29415.35,33264.04
+P0217,Peak Home Decor 217,Home & Kitchen,Home Decor,Peak,8942.89,11486.8
+P0218,Zenith Fiction 218,Books,Fiction,Zenith,15676.94,21595.98
+P0219,Orbit Furniture 219,Home & Kitchen,Furniture,Orbit,802.76,1074.87
+P0220,HomeCraft Watches 220,Accessories,Watches,HomeCraft,23030.6,30029.85
+P0221,Zenith Technology 221,Books,Technology,Zenith,25184.42,33154.71
+P0222,Aster Outdoor 222,Sports,Outdoor,Aster,21425.43,29651.25
+P0223,Nova Technology 223,Books,Technology,Nova,1972.0,2515.84
+P0224,Nova Furniture 224,Home & Kitchen,Furniture,Nova,38810.05,49272.67
+P0225,Nova Women Clothing 225,Fashion,Women Clothing,Nova,20128.04,26260.68
+P0226,Nova Travel Accessories 226,Accessories,Travel Accessories,Nova,16817.99,19255.19
+P0227,Orbit Appliances 227,Home & Kitchen,Appliances,Orbit,13646.62,18184.39
+P0228,Aster Skincare 228,Beauty,Skincare,Aster,48949.73,68389.15
+P0229,Zenith Watches 229,Accessories,Watches,Zenith,1500.74,1790.76
+P0230,Zenith Stationery 230,Accessories,Stationery,Zenith,5339.81,7390.15
+P0231,Nova Home Decor 231,Home & Kitchen,Home Decor,Nova,27902.57,37888.02
+P0232,Zenith Appliances 232,Home & Kitchen,Appliances,Zenith,36155.01,50703.06
+P0233,HomeCraft Appliances 233,Home & Kitchen,Appliances,HomeCraft,47228.82,55095.11
+P0234,Aster Education 234,Books,Education,Aster,44832.34,50404.58
+P0235,Aster Watches 235,Accessories,Watches,Aster,42429.19,49239.77
+P0236,UrbanEdge Appliances 236,Home & Kitchen,Appliances,UrbanEdge,44649.68,62052.18
+P0237,Orbit Makeup 237,Beauty,Makeup,Orbit,41281.6,51181.32
+P0238,HomeCraft Travel Accessories 238,Accessories,Travel Accessories,HomeCraft,31263.82,39239.4
+P0239,UrbanEdge Fiction 239,Books,Fiction,UrbanEdge,43074.24,51363.38
+P0240,Zenith Women Clothing 240,Fashion,Women Clothing,Zenith,5844.76,7637.38
+P0241,Aster Furniture 241,Home & Kitchen,Furniture,Aster,40022.78,50441.53
+P0242,Prime Kitchen 242,Home & Kitchen,Kitchen,Prime,27150.47,36084.27
+P0243,Peak Watches 243,Accessories,Watches,Peak,32305.95,40678.43
+P0244,UrbanEdge Women Clothing 244,Fashion,Women Clothing,UrbanEdge,13724.52,15454.76
+P0245,Viva Bags 245,Fashion,Bags,Viva,40780.46,52377.2
+P0246,Viva Men Clothing 246,Fashion,Men Clothing,Viva,32623.31,45470.85
+P0247,Orbit Watches 247,Accessories,Watches,Orbit,7129.92,8605.93
+P0248,Zenith Jewelry 248,Accessories,Jewelry,Zenith,12648.92,16809.43
+P0249,Orbit Sportswear 249,Sports,Sportswear,Orbit,45733.44,57541.55
+P0250,Orbit Haircare 250,Beauty,Haircare,Orbit,21188.5,26205.46
+P0251,Nova Education 251,Books,Education,Nova,4277.51,5642.21
+P0252,Viva Men Clothing 252,Fashion,Men Clothing,Viva,41878.39,52945.75
+P0253,Aster Skincare 253,Beauty,Skincare,Aster,30578.67,43827.53
+P0254,Zenith Stationery 254,Accessories,Stationery,Zenith,46850.96,63799.24
+P0255,HomeCraft Mobile Accessories 255,Electronics,Mobile Accessories,HomeCraft,27061.16,31755.31
+P0256,Nova Makeup 256,Beauty,Makeup,Nova,24893.86,32784.17
+P0257,Orbit Men Clothing 257,Fashion,Men Clothing,Orbit,23790.73,29349.35
+P0258,Prime Laptops 258,Electronics,Laptops,Prime,35290.54,46492.97
+P0259,TechPro Audio 259,Electronics,Audio,TechPro,40982.25,56711.53
+P0260,Peak Makeup 260,Beauty,Makeup,Peak,29573.0,36644.54
+P0261,Nova Makeup 261,Beauty,Makeup,Nova,6970.41,9992.63
+P0262,Zenith Watches 262,Accessories,Watches,Zenith,37955.86,50513.68
+P0263,Viva Audio 263,Electronics,Audio,Viva,34659.99,48532.12
+P0264,Prime Mobile Accessories 264,Electronics,Mobile Accessories,Prime,32386.25,43680.88
+P0265,Orbit Laptops 265,Electronics,Laptops,Orbit,2115.43,2861.84
+P0266,Aster Watches 266,Accessories,Watches,Aster,27856.96,35549.92
+P0267,Viva Jewelry 267,Accessories,Jewelry,Viva,36591.53,43308.19
+P0268,Aster Footwear 268,Fashion,Footwear,Aster,39797.79,54358.66
+P0269,TechPro Makeup 269,Beauty,Makeup,TechPro,16057.16,22376.33
+P0270,Zenith Mobile Accessories 270,Electronics,Mobile Accessories,Zenith,11615.94,13472.02
+P0271,Viva Footwear 271,Fashion,Footwear,Viva,26583.72,33642.78
+P0272,Aster Travel Accessories 272,Accessories,Travel Accessories,Aster,15867.22,20596.16
+P0273,Prime Outdoor 273,Sports,Outdoor,Prime,36932.11,47703.56
+P0274,UrbanEdge Outdoor 274,Sports,Outdoor,UrbanEdge,1366.38,1922.68
+P0275,Aster Education 275,Books,Education,Aster,9395.82,11713.84
+P0276,Aster Home Decor 276,Home & Kitchen,Home Decor,Aster,622.85,708.42
+P0277,Viva Laptops 277,Electronics,Laptops,Viva,24067.1,31567.61
+P0278,Prime Makeup 278,Beauty,Makeup,Prime,38448.43,48362.86
+P0279,Viva Travel Accessories 279,Accessories,Travel Accessories,Viva,36653.75,41092.68
+P0280,Zenith Outdoor 280,Sports,Outdoor,Zenith,14468.86,17619.91
+P0281,Prime Fiction 281,Books,Fiction,Prime,13971.69,19845.55
+P0282,Nova Watches 282,Accessories,Watches,Nova,19672.76,22841.34
+P0283,Viva Furniture 283,Home & Kitchen,Furniture,Viva,39349.3,45232.24
+P0284,Zenith Education 284,Books,Education,Zenith,44227.32,58303.26
+P0285,UrbanEdge Fiction 285,Books,Fiction,UrbanEdge,8476.64,12266.42
+P0286,HomeCraft Appliances 286,Home & Kitchen,Appliances,HomeCraft,41915.61,50134.75
+P0287,Orbit Kitchen 287,Home & Kitchen,Kitchen,Orbit,2490.23,3104.69
+P0288,Orbit Laptops 288,Electronics,Laptops,Orbit,39012.29,48201.3
+P0289,Aster Outdoor 289,Sports,Outdoor,Aster,44206.73,63045.79
+P0290,Orbit Men Clothing 290,Fashion,Men Clothing,Orbit,25835.11,33122.97
+P0291,TechPro Smart Home 291,Electronics,Smart Home,TechPro,40819.28,48740.89
+P0292,Prime Sportswear 292,Sports,Sportswear,Prime,29708.06,38960.0
+P0293,Prime Footwear 293,Fashion,Footwear,Prime,19649.81,23777.78
+P0294,TechPro Fitness 294,Sports,Fitness,TechPro,47789.23,67120.07
+P0295,Zenith Audio 295,Electronics,Audio,Zenith,46589.74,63484.12
+P0296,Peak Bags 296,Fashion,Bags,Peak,13098.73,17797.62
+P0297,Peak Women Clothing 297,Fashion,Women Clothing,Peak,48111.78,55623.22
+P0298,Nova Skincare 298,Beauty,Skincare,Nova,3216.62,4539.81
+P0299,TechPro Fiction 299,Books,Fiction,TechPro,41260.35,50947.33
+P0300,Nova Bags 300,Fashion,Bags,Nova,43949.7,60789.05
+P0301,Prime Skincare 301,Beauty,Skincare,Prime,16800.34,20139.71
+P0302,HomeCraft Outdoor 302,Sports,Outdoor,HomeCraft,30987.78,42403.57
+P0303,Orbit Watches 303,Accessories,Watches,Orbit,23353.68,32930.87
+P0304,Viva Women Clothing 304,Fashion,Women Clothing,Viva,37213.89,43653.78
+P0305,Aster Haircare 305,Beauty,Haircare,Aster,9777.67,11222.34
+P0306,Prime Kitchen 306,Home & Kitchen,Kitchen,Prime,31645.9,38156.57
+P0307,Zenith Personal Care 307,Beauty,Personal Care,Zenith,40961.17,47612.78
+P0308,Aster Furniture 308,Home & Kitchen,Furniture,Aster,27132.14,39010.25
+P0309,Viva Travel Accessories 309,Accessories,Travel Accessories,Viva,5260.11,7518.2
+P0310,HomeCraft Haircare 310,Beauty,Haircare,HomeCraft,15153.03,20512.61
+P0311,Orbit Fiction 311,Books,Fiction,Orbit,23757.66,27062.68
+P0312,UrbanEdge Furniture 312,Home & Kitchen,Furniture,UrbanEdge,49508.9,66495.27
+P0313,TechPro Personal Care 313,Beauty,Personal Care,TechPro,29780.63,37124.3
+P0314,Nova Sportswear 314,Sports,Sportswear,Nova,16281.97,20861.31
+P0315,Orbit Home Decor 315,Home & Kitchen,Home Decor,Orbit,201.32,236.04
+P0316,HomeCraft Men Clothing 316,Fashion,Men Clothing,HomeCraft,21395.14,27149.53
+P0317,Aster Stationery 317,Accessories,Stationery,Aster,41322.15,50349.53
+P0318,HomeCraft Footwear 318,Fashion,Footwear,HomeCraft,32777.38,39666.39
+P0319,Zenith Mobile Accessories 319,Electronics,Mobile Accessories,Zenith,21701.89,31063.94
+P0320,HomeCraft Sportswear 320,Sports,Sportswear,HomeCraft,19970.08,24173.6
+P0321,Nova Home Decor 321,Home & Kitchen,Home Decor,Nova,16139.03,21933.9
+P0322,TechPro Men Clothing 322,Fashion,Men Clothing,TechPro,1702.03,2272.3
+P0323,Zenith Haircare 323,Beauty,Haircare,Zenith,8088.4,9602.72
+P0324,Zenith Fitness 324,Sports,Fitness,Zenith,38580.45,53965.5
+P0325,TechPro Makeup 325,Beauty,Makeup,TechPro,39870.37,48525.25
+P0326,TechPro Haircare 326,Beauty,Haircare,TechPro,9395.12,11955.22
+P0327,Aster Non-Fiction 327,Books,Non-Fiction,Aster,6390.51,8603.14
+P0328,Peak Skincare 328,Beauty,Skincare,Peak,11393.18,13365.03
+P0329,Viva Non-Fiction 329,Books,Non-Fiction,Viva,13559.32,18755.18
+P0330,Nova Appliances 330,Home & Kitchen,Appliances,Nova,729.28,834.23
+P0331,Peak Women Clothing 331,Fashion,Women Clothing,Peak,14689.38,19821.03
+P0332,Peak Smart Home 332,Electronics,Smart Home,Peak,45404.76,61705.71
+P0333,Prime Appliances 333,Home & Kitchen,Appliances,Prime,12215.94,17659.35
+P0334,Peak Travel Accessories 334,Accessories,Travel Accessories,Peak,30965.06,41858.98
+P0335,UrbanEdge Bags 335,Fashion,Bags,UrbanEdge,16424.1,21200.96
+P0336,Nova Laptops 336,Electronics,Laptops,Nova,41252.03,51073.08
+P0337,Peak Jewelry 337,Accessories,Jewelry,Peak,28441.91,38326.14
+P0338,UrbanEdge Footwear 338,Fashion,Footwear,UrbanEdge,2203.0,2954.72
+P0339,TechPro Kitchen 339,Home & Kitchen,Kitchen,TechPro,44826.63,59004.23
+P0340,Prime Audio 340,Electronics,Audio,Prime,35496.67,49958.72
+P0341,HomeCraft Bags 341,Fashion,Bags,HomeCraft,17071.59,23710.6
+P0342,HomeCraft Stationery 342,Accessories,Stationery,HomeCraft,27717.12,36508.08
+P0343,TechPro Non-Fiction 343,Books,Non-Fiction,TechPro,2181.59,2561.45
+P0344,UrbanEdge Education 344,Books,Education,UrbanEdge,3158.55,3795.14
+P0345,TechPro Fitness 345,Sports,Fitness,TechPro,11077.82,15974.61
+P0346,Zenith Skincare 346,Beauty,Skincare,Zenith,43610.86,55085.15
+P0347,UrbanEdge Appliances 347,Home & Kitchen,Appliances,UrbanEdge,1189.93,1589.24
+P0348,Zenith Team Sports 348,Sports,Team Sports,Zenith,48743.44,65053.36
+P0349,TechPro Footwear 349,Fashion,Footwear,TechPro,11144.97,14021.17
+P0350,Aster Watches 350,Accessories,Watches,Aster,23211.75,32648.02
+P0351,Zenith Jewelry 351,Accessories,Jewelry,Zenith,21360.84,26362.66
+P0352,HomeCraft Haircare 352,Beauty,Haircare,HomeCraft,25316.52,32893.48
+P0353,Prime Appliances 353,Home & Kitchen,Appliances,Prime,22014.98,29925.73
+P0354,UrbanEdge Haircare 354,Beauty,Haircare,UrbanEdge,39678.86,53017.03
+P0355,Orbit Home Decor 355,Home & Kitchen,Home Decor,Orbit,45631.31,54279.29
+P0356,Zenith Outdoor 356,Sports,Outdoor,Zenith,41824.5,50097.86
+P0357,HomeCraft Bags 357,Fashion,Bags,HomeCraft,45465.27,53616.98
+P0358,UrbanEdge Haircare 358,Beauty,Haircare,UrbanEdge,9171.7,12858.24
+P0359,Peak Fitness 359,Sports,Fitness,Peak,43556.88,55184.42
+P0360,HomeCraft Watches 360,Accessories,Watches,HomeCraft,29708.6,34876.79
+P0361,Prime Kitchen 361,Home & Kitchen,Kitchen,Prime,20042.44,28122.26
+P0362,Nova Sportswear 362,Sports,Sportswear,Nova,38707.64,45024.27
+P0363,Orbit Sportswear 363,Sports,Sportswear,Orbit,3813.81,4485.12
+P0364,Orbit Men Clothing 364,Fashion,Men Clothing,Orbit,33519.11,39153.66
+P0365,Zenith Team Sports 365,Sports,Team Sports,Zenith,30914.68,41834.87
+P0366,Prime Technology 366,Books,Technology,Prime,30336.08,37547.62
+P0367,Nova Skincare 367,Beauty,Skincare,Nova,42231.9,58527.97
+P0368,Peak Makeup 368,Beauty,Makeup,Peak,10411.18,12045.04
+P0369,UrbanEdge Women Clothing 369,Fashion,Women Clothing,UrbanEdge,6280.09,7512.7
+P0370,Nova Men Clothing 370,Fashion,Men Clothing,Nova,6237.18,7916.39
+P0371,Viva Sportswear 371,Sports,Sportswear,Viva,5299.95,6958.52
+P0372,HomeCraft Haircare 372,Beauty,Haircare,HomeCraft,49333.51,70965.72
+P0373,UrbanEdge Furniture 373,Home & Kitchen,Furniture,UrbanEdge,16258.06,23429.85
+P0374,Zenith Stationery 374,Accessories,Stationery,Zenith,25852.46,33125.26
+P0375,HomeCraft Haircare 375,Beauty,Haircare,HomeCraft,6418.21,7469.49
+P0376,UrbanEdge Personal Care 376,Beauty,Personal Care,UrbanEdge,10212.39,13707.4
+P0377,Nova Men Clothing 377,Fashion,Men Clothing,Nova,36581.85,42856.88
+P0378,Peak Fiction 378,Books,Fiction,Peak,12877.03,17233.83
+P0379,Orbit Jewelry 379,Accessories,Jewelry,Orbit,1023.17,1228.39
+P0380,Zenith Bags 380,Fashion,Bags,Zenith,38460.69,44511.57
+P0381,HomeCraft Mobile Accessories 381,Electronics,Mobile Accessories,HomeCraft,33874.19,40350.01
+P0382,Viva Fiction 382,Books,Fiction,Viva,28922.68,35720.36
+P0383,Peak Women Clothing 383,Fashion,Women Clothing,Peak,16007.86,22505.85
+P0384,Prime Smart Home 384,Electronics,Smart Home,Prime,4660.51,5663.76
+P0385,UrbanEdge Appliances 385,Home & Kitchen,Appliances,UrbanEdge,20296.4,24922.37
+P0386,Peak Education 386,Books,Education,Peak,45083.58,63554.51
+P0387,Nova Stationery 387,Accessories,Stationery,Nova,6142.42,7983.19
+P0388,Nova Laptops 388,Electronics,Laptops,Nova,18418.11,23036.21
+P0389,Prime Sportswear 389,Sports,Sportswear,Prime,29884.8,38852.53
+P0390,Peak Appliances 390,Home & Kitchen,Appliances,Peak,3798.82,5011.17
+P0391,Orbit Non-Fiction 391,Books,Non-Fiction,Orbit,38003.31,48839.84
+P0392,Zenith Outdoor 392,Sports,Outdoor,Zenith,26026.23,33264.91
+P0393,Orbit Fitness 393,Sports,Fitness,Orbit,5579.58,6523.46
+P0394,HomeCraft Sportswear 394,Sports,Sportswear,HomeCraft,30454.07,41795.52
+P0395,UrbanEdge Non-Fiction 395,Books,Non-Fiction,UrbanEdge,35817.22,46276.11
+P0396,Aster Sportswear 396,Sports,Sportswear,Aster,44851.21,51288.37
+P0397,HomeCraft Watches 397,Accessories,Watches,HomeCraft,46362.67,52848.26
+P0398,Peak Fitness 398,Sports,Fitness,Peak,9848.73,11571.17
+P0399,Viva Personal Care 399,Beauty,Personal Care,Viva,14350.91,17528.28
+P0400,TechPro Travel Accessories 400,Accessories,Travel Accessories,TechPro,29109.46,33463.56
+P0401,UrbanEdge Non-Fiction 401,Books,Non-Fiction,UrbanEdge,13740.31,17264.3
+P0402,Aster Mobile Accessories 402,Electronics,Mobile Accessories,Aster,34103.73,40238.13
+P0403,Aster Sportswear 403,Sports,Sportswear,Aster,14869.62,20547.2
+P0404,Zenith Outdoor 404,Sports,Outdoor,Zenith,48151.9,61613.73
+P0405,Nova Jewelry 405,Accessories,Jewelry,Nova,18769.46,24282.89
+P0406,Aster Stationery 406,Accessories,Stationery,Aster,31953.56,41220.34
+P0407,Orbit Skincare 407,Beauty,Skincare,Orbit,10720.44,14168.39
+P0408,Orbit Men Clothing 408,Fashion,Men Clothing,Orbit,45016.15,55668.28
+P0409,Viva Footwear 409,Fashion,Footwear,Viva,15207.72,20706.01
+P0410,Aster Personal Care 410,Beauty,Personal Care,Aster,33427.36,38492.5
+P0411,Nova Haircare 411,Beauty,Haircare,Nova,21283.65,24912.19
+P0412,UrbanEdge Audio 412,Electronics,Audio,UrbanEdge,23723.66,30761.71
+P0413,Viva Technology 413,Books,Technology,Viva,32152.28,42451.97
+P0414,Prime Furniture 414,Home & Kitchen,Furniture,Prime,19636.66,25845.32
+P0415,UrbanEdge Fiction 415,Books,Fiction,UrbanEdge,13835.83,18222.14
+P0416,Orbit Footwear 416,Fashion,Footwear,Orbit,21495.75,29165.59
+P0417,Aster Audio 417,Electronics,Audio,Aster,17153.34,23846.12
+P0418,Peak Haircare 418,Beauty,Haircare,Peak,28982.59,35082.64
+P0419,Zenith Technology 419,Books,Technology,Zenith,32317.7,42549.41
+P0420,Nova Smart Home 420,Electronics,Smart Home,Nova,11448.82,14163.89
+P0421,Nova Skincare 421,Beauty,Skincare,Nova,41618.38,55808.95
+P0422,Viva Makeup 422,Beauty,Makeup,Viva,13666.7,17980.29
+P0423,Orbit Furniture 423,Home & Kitchen,Furniture,Orbit,16750.15,22460.79
+P0424,UrbanEdge Travel Accessories 424,Accessories,Travel Accessories,UrbanEdge,18242.77,26424.81
+P0425,HomeCraft Jewelry 425,Accessories,Jewelry,HomeCraft,3148.1,4110.03
+P0426,Prime Skincare 426,Beauty,Skincare,Prime,8648.33,10854.76
+P0427,Aster Fiction 427,Books,Fiction,Aster,37844.74,46726.85
+P0428,HomeCraft Personal Care 428,Beauty,Personal Care,HomeCraft,23823.09,29689.14
+P0429,TechPro Travel Accessories 429,Accessories,Travel Accessories,TechPro,7747.94,11215.29
+P0430,Prime Skincare 430,Beauty,Skincare,Prime,33627.19,38693.68
+P0431,Zenith Non-Fiction 431,Books,Non-Fiction,Zenith,37800.23,43929.37
+P0432,HomeCraft Haircare 432,Beauty,Haircare,HomeCraft,35480.92,40162.02
+P0433,UrbanEdge Audio 433,Electronics,Audio,UrbanEdge,17182.47,21404.21
+P0434,Prime Footwear 434,Fashion,Footwear,Prime,27757.04,33886.43
+P0435,Aster Haircare 435,Beauty,Haircare,Aster,47127.99,66365.69
+P0436,Peak Education 436,Books,Education,Peak,24923.63,36074.76
+P0437,Orbit Team Sports 437,Sports,Team Sports,Orbit,25132.48,31442.47
+P0438,TechPro Non-Fiction 438,Books,Non-Fiction,TechPro,33764.04,43748.7
+P0439,TechPro Non-Fiction 439,Books,Non-Fiction,TechPro,39533.02,48251.79
+P0440,Viva Audio 440,Electronics,Audio,Viva,1291.26,1511.74
+P0441,HomeCraft Furniture 441,Home & Kitchen,Furniture,HomeCraft,28716.12,41000.91
+P0442,Peak Men Clothing 442,Fashion,Men Clothing,Peak,15789.33,20843.53
+P0443,Peak Mobile Accessories 443,Electronics,Mobile Accessories,Peak,41492.22,50819.06
+P0444,Peak Kitchen 444,Home & Kitchen,Kitchen,Peak,7446.74,9243.54
+P0445,HomeCraft Outdoor 445,Sports,Outdoor,HomeCraft,6888.04,9903.82
+P0446,HomeCraft Personal Care 446,Beauty,Personal Care,HomeCraft,22059.66,25476.03
+P0447,UrbanEdge Technology 447,Books,Technology,UrbanEdge,32562.52,38103.63
+P0448,TechPro Kitchen 448,Home & Kitchen,Kitchen,TechPro,9710.36,11554.16
+P0449,UrbanEdge Education 449,Books,Education,UrbanEdge,3030.36,4089.05
+P0450,TechPro Audio 450,Electronics,Audio,TechPro,8657.64,9909.78
+P0451,TechPro Haircare 451,Beauty,Haircare,TechPro,9011.65,12149.81
+P0452,HomeCraft Smart Home 452,Electronics,Smart Home,HomeCraft,49835.34,69201.86
+P0453,HomeCraft Travel Accessories 453,Accessories,Travel Accessories,HomeCraft,8811.57,11775.68
+P0454,UrbanEdge Education 454,Books,Education,UrbanEdge,6665.91,9416.13
+P0455,TechPro Technology 455,Books,Technology,TechPro,18482.8,23226.65
+P0456,Viva Education 456,Books,Education,Viva,19445.88,27964.37
+P0457,Viva Jewelry 457,Accessories,Jewelry,Viva,1106.73,1334.43
+P0458,Orbit Footwear 458,Fashion,Footwear,Orbit,9606.29,12721.16
+P0459,Orbit Fitness 459,Sports,Fitness,Orbit,12173.89,17555.22
+P0460,HomeCraft Men Clothing 460,Fashion,Men Clothing,HomeCraft,18664.72,22541.96
+P0461,Viva Home Decor 461,Home & Kitchen,Home Decor,Viva,42241.2,48677.38
+P0462,HomeCraft Women Clothing 462,Fashion,Women Clothing,HomeCraft,43253.32,51919.02
+P0463,TechPro Bags 463,Fashion,Bags,TechPro,18888.03,23613.38
+P0464,Viva Non-Fiction 464,Books,Non-Fiction,Viva,47817.68,55656.81
+P0465,Prime Smart Home 465,Electronics,Smart Home,Prime,47150.13,65394.0
+P0466,Orbit Fitness 466,Sports,Fitness,Orbit,46526.4,55994.95
+P0467,Aster Team Sports 467,Sports,Team Sports,Aster,33018.79,46734.43
+P0468,Nova Audio 468,Electronics,Audio,Nova,3472.6,4483.39
+P0469,Nova Kitchen 469,Home & Kitchen,Kitchen,Nova,22247.16,25267.97
+P0470,Nova Audio 470,Electronics,Audio,Nova,3743.4,4280.63
+P0471,HomeCraft Laptops 471,Electronics,Laptops,HomeCraft,36914.79,45647.83
+P0472,HomeCraft Technology 472,Books,Technology,HomeCraft,38766.48,51879.33
+P0473,Orbit Makeup 473,Beauty,Makeup,Orbit,5055.02,6763.11
+P0474,Nova Women Clothing 474,Fashion,Women Clothing,Nova,14877.92,20439.94
+P0475,UrbanEdge Laptops 475,Electronics,Laptops,UrbanEdge,33417.42,37542.5
+P0476,HomeCraft Haircare 476,Beauty,Haircare,HomeCraft,38765.49,51654.57
+P0477,UrbanEdge Footwear 477,Fashion,Footwear,UrbanEdge,16212.44,18827.95
+P0478,UrbanEdge Appliances 478,Home & Kitchen,Appliances,UrbanEdge,30153.8,39567.8
+P0479,UrbanEdge Travel Accessories 479,Accessories,Travel Accessories,UrbanEdge,6535.57,8049.39
+P0480,Prime Footwear 480,Fashion,Footwear,Prime,18702.53,23613.54
+P0481,Prime Haircare 481,Beauty,Haircare,Prime,8309.64,10057.58
+P0482,TechPro Skincare 482,Beauty,Skincare,TechPro,44363.21,59141.37
+P0483,Aster Furniture 483,Home & Kitchen,Furniture,Aster,43981.54,53010.18
+P0484,Viva Jewelry 484,Accessories,Jewelry,Viva,37788.84,48066.57
+P0485,Aster Technology 485,Books,Technology,Aster,9152.64,10413.63
+P0486,Prime Non-Fiction 486,Books,Non-Fiction,Prime,46878.8,53172.15
+P0487,Viva Women Clothing 487,Fashion,Women Clothing,Viva,36340.1,50507.98
+P0488,TechPro Stationery 488,Accessories,Stationery,TechPro,7661.2,9446.16
+P0489,Viva Education 489,Books,Education,Viva,29578.83,38090.4
+P0490,TechPro Jewelry 490,Accessories,Jewelry,TechPro,7705.73,8868.83
+P0491,Prime Makeup 491,Beauty,Makeup,Prime,38091.91,44675.09
+P0492,Zenith Women Clothing 492,Fashion,Women Clothing,Zenith,12446.94,16924.51
+P0493,Zenith Smart Home 493,Electronics,Smart Home,Zenith,9818.6,13847.56
+P0494,Prime Footwear 494,Fashion,Footwear,Prime,27820.98,37889.77
+P0495,UrbanEdge Stationery 495,Accessories,Stationery,UrbanEdge,17865.92,24630.87
+P0496,Peak Personal Care 496,Beauty,Personal Care,Peak,42425.18,59275.96
+P0497,Prime Skincare 497,Beauty,Skincare,Prime,47909.96,59476.4
+P0498,TechPro Appliances 498,Home & Kitchen,Appliances,TechPro,42122.22,53714.48
+P0499,Orbit Kitchen 499,Home & Kitchen,Kitchen,Orbit,18510.23,23471.74
+P0500,Zenith Haircare 500,Beauty,Haircare,Zenith,10977.87,12794.51
+P0501,Peak Fiction 501,Books,Fiction,Peak,34826.56,39042.73
+P0502,HomeCraft Non-Fiction 502,Books,Non-Fiction,HomeCraft,9188.77,11466.96
+P0503,Aster Audio 503,Electronics,Audio,Aster,24126.5,32135.71
+P0504,Orbit Team Sports 504,Sports,Team Sports,Orbit,28140.01,36723.21
+P0505,UrbanEdge Technology 505,Books,Technology,UrbanEdge,30028.54,39598.88
+P0506,TechPro Personal Care 506,Beauty,Personal Care,TechPro,24988.05,28622.04
+P0507,Orbit Technology 507,Books,Technology,Orbit,35427.89,48899.09
+P0508,HomeCraft Appliances 508,Home & Kitchen,Appliances,HomeCraft,6250.48,8517.63
+P0509,HomeCraft Mobile Accessories 509,Electronics,Mobile Accessories,HomeCraft,3267.73,4524.01
+P0510,Prime Stationery 510,Accessories,Stationery,Prime,46665.7,62160.88
+P0511,HomeCraft Mobile Accessories 511,Electronics,Mobile Accessories,HomeCraft,24883.89,29333.71
+P0512,Aster Jewelry 512,Accessories,Jewelry,Aster,28657.83,37655.35
+P0513,Orbit Smart Home 513,Electronics,Smart Home,Orbit,16825.39,18989.89
+P0514,Peak Mobile Accessories 514,Electronics,Mobile Accessories,Peak,13762.58,17767.02
+P0515,Viva Sportswear 515,Sports,Sportswear,Viva,2948.38,4131.86
+P0516,Viva Footwear 516,Fashion,Footwear,Viva,42120.39,49761.6
+P0517,Orbit Laptops 517,Electronics,Laptops,Orbit,46877.06,63424.02
+P0518,Aster Bags 518,Fashion,Bags,Aster,45210.08,64202.78
+P0519,Peak Smart Home 519,Electronics,Smart Home,Peak,3005.42,3589.44
+P0520,Prime Personal Care 520,Beauty,Personal Care,Prime,37606.05,50271.59
+P0521,Zenith Skincare 521,Beauty,Skincare,Zenith,2994.18,3632.3
+P0522,TechPro Makeup 522,Beauty,Makeup,TechPro,13889.28,19163.76
+P0523,Peak Bags 523,Fashion,Bags,Peak,21530.01,30115.76
+P0524,Prime Technology 524,Books,Technology,Prime,24455.42,27661.34
+P0525,Orbit Haircare 525,Beauty,Haircare,Orbit,28165.34,34760.36
+P0526,Aster Men Clothing 526,Fashion,Men Clothing,Aster,4458.27,5341.63
+P0527,Zenith Appliances 527,Home & Kitchen,Appliances,Zenith,28074.38,40122.54
+P0528,Zenith Women Clothing 528,Fashion,Women Clothing,Zenith,13118.87,17857.02
+P0529,UrbanEdge Men Clothing 529,Fashion,Men Clothing,UrbanEdge,7376.51,10026.9
+P0530,Nova Team Sports 530,Sports,Team Sports,Nova,23277.03,33536.65
+P0531,Prime Skincare 531,Beauty,Skincare,Prime,1248.45,1694.9
+P0532,Prime Jewelry 532,Accessories,Jewelry,Prime,42553.21,55540.6
+P0533,UrbanEdge Smart Home 533,Electronics,Smart Home,UrbanEdge,20288.3,26355.32
+P0534,Nova Jewelry 534,Accessories,Jewelry,Nova,27245.38,31249.62
+P0535,Nova Non-Fiction 535,Books,Non-Fiction,Nova,21517.23,25100.21
+P0536,Prime Technology 536,Books,Technology,Prime,33500.76,42631.64
+P0537,Aster Kitchen 537,Home & Kitchen,Kitchen,Aster,27339.78,31182.39
+P0538,Orbit Technology 538,Books,Technology,Orbit,48906.38,67589.43
+P0539,Aster Smart Home 539,Electronics,Smart Home,Aster,43625.96,56705.01
+P0540,HomeCraft Haircare 540,Beauty,Haircare,HomeCraft,26041.39,30927.04
+P0541,Peak Sportswear 541,Sports,Sportswear,Peak,8206.75,9883.49
+P0542,Zenith Fitness 542,Sports,Fitness,Zenith,49251.73,67709.51
+P0543,Prime Jewelry 543,Accessories,Jewelry,Prime,4843.47,5973.98
+P0544,Orbit Skincare 544,Beauty,Skincare,Orbit,24965.95,28830.84
+P0545,Prime Makeup 545,Beauty,Makeup,Prime,19959.46,22969.84
+P0546,Zenith Sportswear 546,Sports,Sportswear,Zenith,9458.16,10886.64
+P0547,Prime Personal Care 547,Beauty,Personal Care,Prime,28943.03,38477.22
+P0548,Zenith Watches 548,Accessories,Watches,Zenith,26081.5,33063.75
+P0549,UrbanEdge Technology 549,Books,Technology,UrbanEdge,15940.57,22362.53
+P0550,UrbanEdge Home Decor 550,Home & Kitchen,Home Decor,UrbanEdge,8567.38,11029.02
+P0551,Aster Skincare 551,Beauty,Skincare,Aster,9333.61,13207.21
+P0552,Viva Personal Care 552,Beauty,Personal Care,Viva,22100.12,29239.53
+P0553,Prime Education 553,Books,Education,Prime,40209.64,51738.48
+P0554,Aster Audio 554,Electronics,Audio,Aster,6253.33,8500.22
+P0555,Peak Bags 555,Fashion,Bags,Peak,48992.16,65479.21
+P0556,Prime Kitchen 556,Home & Kitchen,Kitchen,Prime,4787.57,5408.47
+P0557,Orbit Haircare 557,Beauty,Haircare,Orbit,4108.42,5593.18
+P0558,Prime Team Sports 558,Sports,Team Sports,Prime,40980.32,53211.39
+P0559,Prime Appliances 559,Home & Kitchen,Appliances,Prime,23637.72,32883.38
+P0560,Viva Skincare 560,Beauty,Skincare,Viva,12827.95,17835.39
+P0561,Orbit Personal Care 561,Beauty,Personal Care,Orbit,12330.35,14269.56
+P0562,Nova Women Clothing 562,Fashion,Women Clothing,Nova,12107.72,14127.9
+P0563,UrbanEdge Audio 563,Electronics,Audio,UrbanEdge,37478.99,50029.91
+P0564,Viva Fiction 564,Books,Fiction,Viva,40338.86,56411.21
+P0565,Nova Home Decor 565,Home & Kitchen,Home Decor,Nova,6444.3,8655.59
+P0566,Zenith Footwear 566,Fashion,Footwear,Zenith,340.28,457.66
+P0567,HomeCraft Fiction 567,Books,Fiction,HomeCraft,11474.9,16021.53
+P0568,TechPro Travel Accessories 568,Accessories,Travel Accessories,TechPro,34753.41,44803.26
+P0569,Viva Education 569,Books,Education,Viva,1804.49,2202.02
+P0570,HomeCraft Technology 570,Books,Technology,HomeCraft,43579.54,59826.05
+P0571,UrbanEdge Appliances 571,Home & Kitchen,Appliances,UrbanEdge,32590.81,45903.99
+P0572,UrbanEdge Home Decor 572,Home & Kitchen,Home Decor,UrbanEdge,22435.72,28536.4
+P0573,Zenith Skincare 573,Beauty,Skincare,Zenith,6573.11,8257.21
+P0574,HomeCraft Jewelry 574,Accessories,Jewelry,HomeCraft,1047.3,1318.63
+P0575,Peak Non-Fiction 575,Books,Non-Fiction,Peak,14109.86,19799.7
+P0576,TechPro Furniture 576,Home & Kitchen,Furniture,TechPro,41328.05,55824.86
+P0577,Aster Personal Care 577,Beauty,Personal Care,Aster,31124.02,40602.25
+P0578,Prime Makeup 578,Beauty,Makeup,Prime,14183.83,19970.96
+P0579,Peak Technology 579,Books,Technology,Peak,6144.32,7020.21
+P0580,Prime Mobile Accessories 580,Electronics,Mobile Accessories,Prime,768.34,979.4
+P0581,Viva Mobile Accessories 581,Electronics,Mobile Accessories,Viva,14967.3,18244.74
+P0582,HomeCraft Fiction 582,Books,Fiction,HomeCraft,3364.89,4742.78
+P0583,Peak Men Clothing 583,Fashion,Men Clothing,Peak,44631.28,52716.64
+P0584,Nova Travel Accessories 584,Accessories,Travel Accessories,Nova,14371.72,18131.8
+P0585,UrbanEdge Appliances 585,Home & Kitchen,Appliances,UrbanEdge,28731.46,38425.81
+P0586,TechPro Skincare 586,Beauty,Skincare,TechPro,24495.48,33397.06
+P0587,Prime Laptops 587,Electronics,Laptops,Prime,33509.63,46701.19
+P0588,Aster Smart Home 588,Electronics,Smart Home,Aster,21606.81,26459.53
+P0589,Prime Haircare 589,Beauty,Haircare,Prime,17139.66,20128.68
+P0590,Viva Technology 590,Books,Technology,Viva,31620.68,41589.42
+P0591,HomeCraft Sportswear 591,Sports,Sportswear,HomeCraft,33869.85,39406.18
+P0592,TechPro Haircare 592,Beauty,Haircare,TechPro,32663.38,46828.68
+P0593,Aster Footwear 593,Fashion,Footwear,Aster,49194.44,59464.1
+P0594,Peak Non-Fiction 594,Books,Non-Fiction,Peak,12831.42,15903.41
+P0595,Orbit Haircare 595,Beauty,Haircare,Orbit,45382.9,54406.05
+P0596,Prime Men Clothing 596,Fashion,Men Clothing,Prime,16667.65,21319.15
+P0597,HomeCraft Education 597,Books,Education,HomeCraft,10468.58,13509.38
+P0598,Nova Fiction 598,Books,Fiction,Nova,11070.58,12533.2
+P0599,Orbit Skincare 599,Beauty,Skincare,Orbit,23223.17,29370.75
+P0600,Peak Non-Fiction 600,Books,Non-Fiction,Peak,46597.92,58294.7
+P0601,Prime Fitness 601,Sports,Fitness,Prime,40937.6,53031.71
+P0602,Aster Home Decor 602,Home & Kitchen,Home Decor,Aster,43729.99,56099.91
+P0603,TechPro Furniture 603,Home & Kitchen,Furniture,TechPro,22612.26,32261.16
+P0604,Zenith Fitness 604,Sports,Fitness,Zenith,21178.13,26592.04
+P0605,Nova Fitness 605,Sports,Fitness,Nova,41215.95,59151.89
+P0606,Zenith Men Clothing 606,Fashion,Men Clothing,Zenith,43164.59,48374.31
+P0607,Aster Fiction 607,Books,Fiction,Aster,2171.85,3057.16
+P0608,HomeCraft Women Clothing 608,Fashion,Women Clothing,HomeCraft,19284.37,24501.91
+P0609,TechPro Men Clothing 609,Fashion,Men Clothing,TechPro,29876.63,38880.33
+P0610,Orbit Laptops 610,Electronics,Laptops,Orbit,16155.89,22092.38
+P0611,Prime Footwear 611,Fashion,Footwear,Prime,32375.54,45748.35
+P0612,UrbanEdge Outdoor 612,Sports,Outdoor,UrbanEdge,7072.74,8191.6
+P0613,TechPro Travel Accessories 613,Accessories,Travel Accessories,TechPro,36240.06,42030.65
+P0614,Peak Men Clothing 614,Fashion,Men Clothing,Peak,41476.53,60021.39
+P0615,Prime Men Clothing 615,Fashion,Men Clothing,Prime,21188.41,25794.0
+P0616,Orbit Audio 616,Electronics,Audio,Orbit,45520.21,63120.48
+P0617,Prime Stationery 617,Accessories,Stationery,Prime,36499.3,48735.92
+P0618,Peak Skincare 618,Beauty,Skincare,Peak,42614.29,53407.91
+P0619,Prime Sportswear 619,Sports,Sportswear,Prime,15419.73,21284.86
+P0620,UrbanEdge Personal Care 620,Beauty,Personal Care,UrbanEdge,19304.35,24488.35
+P0621,Prime Makeup 621,Beauty,Makeup,Prime,21634.61,26507.29
+P0622,Prime Footwear 622,Fashion,Footwear,Prime,1516.9,1895.64
+P0623,Zenith Jewelry 623,Accessories,Jewelry,Zenith,8406.57,11206.75
+P0624,Nova Team Sports 624,Sports,Team Sports,Nova,17391.99,20365.53
+P0625,UrbanEdge Outdoor 625,Sports,Outdoor,UrbanEdge,31899.58,39313.02
+P0626,Nova Stationery 626,Accessories,Stationery,Nova,5197.81,7274.63
+P0627,HomeCraft Bags 627,Fashion,Bags,HomeCraft,29074.04,37932.82
+P0628,Nova Travel Accessories 628,Accessories,Travel Accessories,Nova,7156.57,9162.16
+P0629,HomeCraft Home Decor 629,Home & Kitchen,Home Decor,HomeCraft,5100.21,6063.77
+P0630,Orbit Appliances 630,Home & Kitchen,Appliances,Orbit,19862.4,24298.83
+P0631,Viva Sportswear 631,Sports,Sportswear,Viva,14568.85,20644.46
+P0632,Orbit Fitness 632,Sports,Fitness,Orbit,18833.96,24040.08
+P0633,UrbanEdge Technology 633,Books,Technology,UrbanEdge,41361.36,59755.76
+P0634,HomeCraft Sportswear 634,Sports,Sportswear,HomeCraft,1692.24,2437.41
+P0635,Viva Technology 635,Books,Technology,Viva,7834.13,10205.72
+P0636,Peak Men Clothing 636,Fashion,Men Clothing,Peak,12458.34,17400.83
+P0637,UrbanEdge Furniture 637,Home & Kitchen,Furniture,UrbanEdge,13077.84,15487.12
+P0638,Viva Laptops 638,Electronics,Laptops,Viva,48325.91,63019.11
+P0639,Zenith Kitchen 639,Home & Kitchen,Kitchen,Zenith,49985.73,58466.91
+P0640,HomeCraft Footwear 640,Fashion,Footwear,HomeCraft,20178.67,29218.11
+P0641,Zenith Haircare 641,Beauty,Haircare,Zenith,16392.28,22646.46
+P0642,Aster Kitchen 642,Home & Kitchen,Kitchen,Aster,19847.62,22487.78
+P0643,HomeCraft Laptops 643,Electronics,Laptops,HomeCraft,45361.1,52785.94
+P0644,UrbanEdge Kitchen 644,Home & Kitchen,Kitchen,UrbanEdge,36148.84,46849.53
+P0645,Viva Haircare 645,Beauty,Haircare,Viva,37331.12,48578.11
+P0646,Zenith Fitness 646,Sports,Fitness,Zenith,13897.01,19587.0
+P0647,Nova Haircare 647,Beauty,Haircare,Nova,47463.24,61192.35
+P0648,HomeCraft Personal Care 648,Beauty,Personal Care,HomeCraft,43197.84,56774.12
+P0649,Peak Bags 649,Fashion,Bags,Peak,26193.84,34201.16
+P0650,Prime Stationery 650,Accessories,Stationery,Prime,18209.06,24754.97
+P0651,UrbanEdge Outdoor 651,Sports,Outdoor,UrbanEdge,22256.27,29349.31
+P0652,Aster Travel Accessories 652,Accessories,Travel Accessories,Aster,47808.95,56708.9
+P0653,HomeCraft Smart Home 653,Electronics,Smart Home,HomeCraft,307.92,409.92
+P0654,Zenith Smart Home 654,Electronics,Smart Home,Zenith,3263.51,4606.59
+P0655,Aster Kitchen 655,Home & Kitchen,Kitchen,Aster,1102.94,1408.85
+P0656,TechPro Outdoor 656,Sports,Outdoor,TechPro,34672.74,40371.68
+P0657,UrbanEdge Fiction 657,Books,Fiction,UrbanEdge,16770.36,22839.67
+P0658,TechPro Fiction 658,Books,Fiction,TechPro,49891.37,67021.62
+P0659,Aster Smart Home 659,Electronics,Smart Home,Aster,265.53,301.26
+P0660,Viva Skincare 660,Beauty,Skincare,Viva,37062.74,43257.43
+P0661,Prime Team Sports 661,Sports,Team Sports,Prime,38340.88,53644.8
+P0662,Zenith Footwear 662,Fashion,Footwear,Zenith,20045.14,27234.12
+P0663,HomeCraft Technology 663,Books,Technology,HomeCraft,20444.26,23342.91
+P0664,TechPro Appliances 664,Home & Kitchen,Appliances,TechPro,31659.68,41487.59
+P0665,TechPro Men Clothing 665,Fashion,Men Clothing,TechPro,26200.44,31934.58
+P0666,UrbanEdge Audio 666,Electronics,Audio,UrbanEdge,39756.6,53804.14
+P0667,UrbanEdge Haircare 667,Beauty,Haircare,UrbanEdge,35548.99,47637.85
+P0668,UrbanEdge Travel Accessories 668,Accessories,Travel Accessories,UrbanEdge,14158.07,19611.04
+P0669,Aster Technology 669,Books,Technology,Aster,45319.63,55566.11
+P0670,Nova Sportswear 670,Sports,Sportswear,Nova,27516.68,32809.8
+P0671,TechPro Fitness 671,Sports,Fitness,TechPro,17987.03,23990.74
+P0672,Nova Education 672,Books,Education,Nova,36031.6,50663.6
+P0673,HomeCraft Women Clothing 673,Fashion,Women Clothing,HomeCraft,31295.48,35792.2
+P0674,UrbanEdge Women Clothing 674,Fashion,Women Clothing,UrbanEdge,35740.54,49730.69
+P0675,HomeCraft Jewelry 675,Accessories,Jewelry,HomeCraft,7272.37,10005.79
+P0676,Aster Bags 676,Fashion,Bags,Aster,8057.41,11369.47
+P0677,Prime Footwear 677,Fashion,Footwear,Prime,37469.96,45893.34
+P0678,Orbit Watches 678,Accessories,Watches,Orbit,39183.38,53131.2
+P0679,Nova Non-Fiction 679,Books,Non-Fiction,Nova,3275.08,4575.23
+P0680,Viva Mobile Accessories 680,Electronics,Mobile Accessories,Viva,47031.36,53958.9
+P0681,Prime Makeup 681,Beauty,Makeup,Prime,18107.66,21896.32
+P0682,HomeCraft Furniture 682,Home & Kitchen,Furniture,HomeCraft,39478.28,55834.83
+P0683,Nova Sportswear 683,Sports,Sportswear,Nova,18959.09,27092.27
+P0684,Nova Kitchen 684,Home & Kitchen,Kitchen,Nova,34397.91,44131.1
+P0685,Prime Smart Home 685,Electronics,Smart Home,Prime,35237.28,39516.49
+P0686,Viva Watches 686,Accessories,Watches,Viva,43794.23,51691.49
+P0687,Nova Makeup 687,Beauty,Makeup,Nova,33854.0,48462.48
+P0688,HomeCraft Laptops 688,Electronics,Laptops,HomeCraft,39123.92,52135.33
+P0689,Viva Men Clothing 689,Fashion,Men Clothing,Viva,25003.75,31181.92
+P0690,UrbanEdge Audio 690,Electronics,Audio,UrbanEdge,31776.04,43671.64
+P0691,Aster Smart Home 691,Electronics,Smart Home,Aster,38413.25,48302.61
+P0692,UrbanEdge Team Sports 692,Sports,Team Sports,UrbanEdge,10717.9,14329.05
+P0693,Zenith Furniture 693,Home & Kitchen,Furniture,Zenith,32438.5,44854.64
+P0694,UrbanEdge Watches 694,Accessories,Watches,UrbanEdge,19827.51,28297.16
+P0695,TechPro Haircare 695,Beauty,Haircare,TechPro,15884.02,21170.14
+P0696,Zenith Team Sports 696,Sports,Team Sports,Zenith,23487.48,30795.09
+P0697,TechPro Team Sports 697,Sports,Team Sports,TechPro,33393.3,46473.19
+P0698,Viva Non-Fiction 698,Books,Non-Fiction,Viva,13489.49,18827.4
+P0699,Viva Fiction 699,Books,Fiction,Viva,45566.77,63639.81
+P0700,Orbit Smart Home 700,Electronics,Smart Home,Orbit,1716.38,2339.33
+P0701,Peak Fiction 701,Books,Fiction,Peak,13443.76,18272.79
+P0702,Orbit Smart Home 702,Electronics,Smart Home,Orbit,26023.76,34965.24
+P0703,Nova Makeup 703,Beauty,Makeup,Nova,26136.61,37691.2
+P0704,Viva Furniture 704,Home & Kitchen,Furniture,Viva,3957.79,4932.4
+P0705,Viva Mobile Accessories 705,Electronics,Mobile Accessories,Viva,13389.3,15073.57
+P0706,Nova Fitness 706,Sports,Fitness,Nova,36990.47,44154.67
+P0707,Viva Mobile Accessories 707,Electronics,Mobile Accessories,Viva,32375.97,46669.45
+P0708,Prime Stationery 708,Accessories,Stationery,Prime,27416.12,38213.19
+P0709,Zenith Watches 709,Accessories,Watches,Zenith,22981.09,28757.2
+P0710,TechPro Personal Care 710,Beauty,Personal Care,TechPro,35550.25,50813.21
+P0711,Aster Bags 711,Fashion,Bags,Aster,33631.37,44128.69
+P0712,Viva Audio 712,Electronics,Audio,Viva,26607.26,35515.79
+P0713,Peak Home Decor 713,Home & Kitchen,Home Decor,Peak,18379.19,21951.66
+P0714,Orbit Makeup 714,Beauty,Makeup,Orbit,44819.34,62727.99
+P0715,TechPro Kitchen 715,Home & Kitchen,Kitchen,TechPro,7476.09,10374.35
+P0716,Nova Makeup 716,Beauty,Makeup,Nova,17357.83,24696.21
+P0717,Prime Technology 717,Books,Technology,Prime,44523.54,60264.75
+P0718,Nova Women Clothing 718,Fashion,Women Clothing,Nova,46540.75,59763.59
+P0719,Zenith Audio 719,Electronics,Audio,Zenith,6843.6,9828.22
+P0720,Orbit Furniture 720,Home & Kitchen,Furniture,Orbit,34029.07,38968.69
+P0721,Peak Non-Fiction 721,Books,Non-Fiction,Peak,38078.59,49519.82
+P0722,TechPro Fiction 722,Books,Fiction,TechPro,8412.63,10659.04
+P0723,Nova Skincare 723,Beauty,Skincare,Nova,6979.4,10108.57
+P0724,Peak Footwear 724,Fashion,Footwear,Peak,5578.33,7419.5
+P0725,Zenith Personal Care 725,Beauty,Personal Care,Zenith,35629.38,51440.89
+P0726,Viva Smart Home 726,Electronics,Smart Home,Viva,21934.24,28862.72
+P0727,Peak Jewelry 727,Accessories,Jewelry,Peak,799.52,899.21
+P0728,UrbanEdge Makeup 728,Beauty,Makeup,UrbanEdge,34960.81,43715.62
+P0729,Aster Women Clothing 729,Fashion,Women Clothing,Aster,19730.77,27660.43
+P0730,HomeCraft Technology 730,Books,Technology,HomeCraft,12479.91,16615.79
+P0731,HomeCraft Watches 731,Accessories,Watches,HomeCraft,28319.5,38929.03
+P0732,Prime Technology 732,Books,Technology,Prime,41795.08,57629.52
+P0733,Orbit Personal Care 733,Beauty,Personal Care,Orbit,40266.94,45710.98
+P0734,Zenith Bags 734,Fashion,Bags,Zenith,42424.9,57720.11
+P0735,Viva Furniture 735,Home & Kitchen,Furniture,Viva,12403.5,15540.5
+P0736,Orbit Skincare 736,Beauty,Skincare,Orbit,45083.95,52782.32
+P0737,UrbanEdge Stationery 737,Accessories,Stationery,UrbanEdge,49663.76,56359.46
+P0738,Nova Sportswear 738,Sports,Sportswear,Nova,31826.87,36598.93
+P0739,TechPro Education 739,Books,Education,TechPro,47553.79,62316.89
+P0740,UrbanEdge Fiction 740,Books,Fiction,UrbanEdge,49623.25,61904.34
+P0741,UrbanEdge Sportswear 741,Sports,Sportswear,UrbanEdge,32883.06,39437.69
+P0742,HomeCraft Women Clothing 742,Fashion,Women Clothing,HomeCraft,5224.91,6724.28
+P0743,Prime Kitchen 743,Home & Kitchen,Kitchen,Prime,11550.42,16581.62
+P0744,Zenith Non-Fiction 744,Books,Non-Fiction,Zenith,14231.57,20403.11
+P0745,Zenith Team Sports 745,Sports,Team Sports,Zenith,29067.43,37511.82
+P0746,TechPro Footwear 746,Fashion,Footwear,TechPro,7319.15,9236.28
+P0747,Orbit Stationery 747,Accessories,Stationery,Orbit,44644.03,56180.84
+P0748,Orbit Makeup 748,Beauty,Makeup,Orbit,44461.04,57785.43
+P0749,Zenith Fitness 749,Sports,Fitness,Zenith,9428.87,11592.01
+P0750,Prime Jewelry 750,Accessories,Jewelry,Prime,18313.06,22294.86
+P0751,Nova Kitchen 751,Home & Kitchen,Kitchen,Nova,20559.19,28527.73
+P0752,HomeCraft Watches 752,Accessories,Watches,HomeCraft,34726.86,47731.05
+P0753,TechPro Bags 753,Fashion,Bags,TechPro,25855.62,32911.28
+P0754,HomeCraft Team Sports 754,Sports,Team Sports,HomeCraft,21347.63,24174.02
+P0755,Prime Fiction 755,Books,Fiction,Prime,150.58,189.35
+P0756,Viva Non-Fiction 756,Books,Non-Fiction,Viva,36197.94,42937.45
+P0757,Viva Jewelry 757,Accessories,Jewelry,Viva,15301.53,18301.2
+P0758,HomeCraft Furniture 758,Home & Kitchen,Furniture,HomeCraft,48347.25,57727.43
+P0759,Prime Travel Accessories 759,Accessories,Travel Accessories,Prime,42444.01,53456.86
+P0760,Viva Women Clothing 760,Fashion,Women Clothing,Viva,35674.17,49570.59
+P0761,Peak Fiction 761,Books,Fiction,Peak,20376.7,24304.54
+P0762,Peak Fiction 762,Books,Fiction,Peak,29593.3,39599.82
+P0763,Orbit Home Decor 763,Home & Kitchen,Home Decor,Orbit,35509.64,41731.5
+P0764,Prime Jewelry 764,Accessories,Jewelry,Prime,13552.01,17988.71
+P0765,Nova Fiction 765,Books,Fiction,Nova,30137.46,36703.35
+P0766,Viva Audio 766,Electronics,Audio,Viva,28070.57,38671.18
+P0767,TechPro Watches 767,Accessories,Watches,TechPro,18558.65,26499.25
+P0768,Aster Bags 768,Fashion,Bags,Aster,23166.55,32987.5
+P0769,Aster Jewelry 769,Accessories,Jewelry,Aster,42546.01,52489.84
+P0770,Prime Footwear 770,Fashion,Footwear,Prime,9882.74,12194.93
+P0771,HomeCraft Technology 771,Books,Technology,HomeCraft,7992.72,9265.39
+P0772,Aster Smart Home 772,Electronics,Smart Home,Aster,27533.09,33671.72
+P0773,HomeCraft Footwear 773,Fashion,Footwear,HomeCraft,39342.35,53598.7
+P0774,TechPro Men Clothing 774,Fashion,Men Clothing,TechPro,39141.24,45444.79
+P0775,Nova Non-Fiction 775,Books,Non-Fiction,Nova,48517.32,61346.67
+P0776,TechPro Personal Care 776,Beauty,Personal Care,TechPro,35353.73,45829.6
+P0777,Nova Kitchen 777,Home & Kitchen,Kitchen,Nova,15545.4,19884.86
+P0778,TechPro Team Sports 778,Sports,Team Sports,TechPro,47630.49,56909.86
+P0779,Prime Furniture 779,Home & Kitchen,Furniture,Prime,7990.07,9765.7
+P0780,Zenith Jewelry 780,Accessories,Jewelry,Zenith,40848.08,52510.21
+P0781,Zenith Jewelry 781,Accessories,Jewelry,Zenith,46774.56,65518.27
+P0782,TechPro Stationery 782,Accessories,Stationery,TechPro,756.02,1014.9
+P0783,Nova Skincare 783,Beauty,Skincare,Nova,1136.81,1419.79
+P0784,Nova Sportswear 784,Sports,Sportswear,Nova,46759.47,59014.11
+P0785,Viva Haircare 785,Beauty,Haircare,Viva,3557.41,4904.39
+P0786,Prime Non-Fiction 786,Books,Non-Fiction,Prime,34319.38,42202.9
+P0787,Aster Women Clothing 787,Fashion,Women Clothing,Aster,47230.76,62900.62
+P0788,Aster Education 788,Books,Education,Aster,10069.76,12668.26
+P0789,Zenith Fiction 789,Books,Fiction,Zenith,49519.53,60776.99
+P0790,Prime Jewelry 790,Accessories,Jewelry,Prime,49021.38,55995.94
+P0791,Nova Outdoor 791,Sports,Outdoor,Nova,5290.6,6881.85
+P0792,Prime Haircare 792,Beauty,Haircare,Prime,36933.57,49952.76
+P0793,Nova Laptops 793,Electronics,Laptops,Nova,19970.98,24109.19
+P0794,Prime Women Clothing 794,Fashion,Women Clothing,Prime,37047.04,49203.33
+P0795,Peak Women Clothing 795,Fashion,Women Clothing,Peak,7325.5,9643.79
+P0796,Peak Kitchen 796,Home & Kitchen,Kitchen,Peak,3556.46,4488.34
+P0797,TechPro Personal Care 797,Beauty,Personal Care,TechPro,31238.89,41672.89
+P0798,UrbanEdge Fiction 798,Books,Fiction,UrbanEdge,35234.05,43802.12
+P0799,Prime Furniture 799,Home & Kitchen,Furniture,Prime,35375.5,46741.73
+P0800,HomeCraft Audio 800,Electronics,Audio,HomeCraft,12588.79,14107.83
